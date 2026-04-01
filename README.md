@@ -1,20 +1,101 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Enterprise POS
 
-# Run and deploy your AI Studio app
+Enterprise POS is a web-based point of sale system designed to handle product management, transactions, and basic reporting in a simple and efficient workflow.
+This project focuses on usability, speed, and a clean interface for daily operational use.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/3d7c4191-f809-42ec-a211-b6f1169a1c99
+## Overview
 
-## Run Locally
+This application allows users to manage products, process transactions, and monitor sales activity from a single interface.
+It is built with a modern frontend approach to ensure responsiveness and ease of use across devices.
 
-**Prerequisites:**  Node.js
+---
 
+## Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+* Product listing with dynamic data
+* Add and manage product data
+* Transaction input with real-time calculation
+* Daily summary tracking
+* Search functionality for quick access to items
+* Responsive layout for desktop and mobile
+
+---
+
+## Tech Stack
+
+* React / Next.js
+* JavaScript
+* Tailwind CSS / Bootstrap
+* REST API (if applicable)
+* Local or database-based storage
+
+---
+
+## Getting Started
+
+Clone the repository:
+
+```bash id="4s5xk9"
+git clone https://github.com/fattahmaulana/enterprise-pos.git
+cd enterprise-pos
+```
+
+Install dependencies:
+
+```bash id="d7l2pf"
+npm install
+```
+
+Run the development server:
+
+```bash id="q8s3vn"
+npm run dev
+```
+
+Then open:
+
+```id="c0k1ma"
+http://localhost:3000
+```
+
+---
+
+## Project Structure
+
+The project is structured to keep components modular and maintainable:
+
+```id="g5n8we"
+src/
+  components/
+  pages/
+  utils/
+  assets/
+```
+
+---
+
+## Notes
+
+* Environment variables should not be committed
+* Use `.gitignore` to exclude sensitive files
+* Designed for further scalability (auth, reporting, API integration)
+
+---
+
+## Roadmap
+
+Planned improvements include:
+
+* Role-based access (admin / cashier)
+* Export reports (PDF)
+* Integration with external APIs
+* Performance optimization
+
+---
+
+## Author
+
+Maulana Abdul Fattah
+Informatics Engineering Student
